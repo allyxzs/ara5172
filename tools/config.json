@@ -1,0 +1,33 @@
+{
+ "n": 5172,
+ "name": "Mods & Communities Chronicler",
+ "function": "mods & communities chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ffc6ff",
+ "layout": "coop",
+ "port": 51720,
+ "defaults": [
+  32.0,
+  8.0,
+  3.0,
+  10.0
+ ],
+ "result": [
+  24.0,
+  2.4,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (mods and community projects)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 22 l10 12-10 12-10-12 Z M38 52 l10 12-10 12-10-12 Z M82 52 l10 12-10 12-10-12 Z M60 78 l10 12-10 12-10-12 Z\" fill=\"none\" stroke=\"#ffc6ff\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"34\" r=\"4\" fill=\"#ffc6ff\"/></svg>"
+}
